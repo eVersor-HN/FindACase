@@ -2,7 +2,7 @@
 
 File encryption as a single HTML file for Windows and Android. Encrypts files into a standard age vault, no installation. Offline, no account, no telemetry. Proprietary.
 
-Version 1.0.1 · Browser (Windows, Android, Linux, macOS) · Proprietary · active
+Version 1.0.1 · Browser (Windows, Android, Linux, macOS) · Proprietary · paused
 
 ## Download
 

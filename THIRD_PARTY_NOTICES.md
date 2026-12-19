@@ -1,3 +1,20 @@
+# Third-party notices
+
+FindACase bundles the following components in minified form with their copyright notices preserved. Each keeps its own license.
+
+| Component | Version | License |
+|---|---|---|
+| age-encryption (typage) | 0.2.4 | BSD-3-Clause |
+| @noble/ciphers | 1.3.0 | MIT |
+| @noble/curves | 1.9.7 | MIT |
+| @noble/hashes | 1.8.0 | MIT |
+| @scure/base | 1.2.6 | MIT |
+
+The release package contains the same text as `THIRD-PARTY-NOTICES.txt`.
+
+## Full license texts
+
+```
 ================================================================================
 FindACase — THIRD-PARTY NOTICES
 ================================================================================
@@ -157,3 +174,4 @@ THE SOFTWARE.
 ================================================================================
 End of third-party notices
 ================================================================================
+```

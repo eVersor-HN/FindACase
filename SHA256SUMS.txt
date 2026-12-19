@@ -1,1 +1,4 @@
-fad0b489b7cae4aed24667d8cda1970f75c3ebfe2a140242026cb5bf6102e4c7  FindACase.html
+fad0b489b7cae4aed24667d8cda1970f75c3ebfe2a140242026cb5bf6102e4c7  FindACase-1.0.1.html
+456c20721d523c1a1cceb875092f6fca0f2ffca17f108788ad19b2d43d7e66b4  FindACase-1.0.1.zip
+3d31550d05e88a9f4db5abe48292eddcd253774565c7ff52edc99b519297cf3d  FindACase-1.0.0.html
+82bd690c0b5e79f57a5bc25f4dc7aacffd588c447b8bfdb30ca88d6b9cdfa582  FindACase-1.0.0.zip
